@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1> Guess My Number!</h1>
+        <p class="range-info">Between 1 and 20</p>
+
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-label">Score</div>
+                <div class="stat-value" id="score">20</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">Highscore</div>
+                <div class="stat-value" id="highscore">0</div>
+            </div>
+        </div>
+
+        <div class="game-over" id="gameOver">
+            <h2>Congratulations!</h2>
+            <p>You guessed the correct number!</p>
+            <p>The number was <span id="winningNumber"></span></p>
+            <p>You did it in <span id="totalAttempts"></span> attempts!</p>
+        </div>
+
+        <div class="game-area">
+            <div class="input-group">
+                <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="20">
+                <button id="checkBtn">Check!</button>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+            <div class="feedback hidden" id="feedback">Start guessing...</div>
+        </div>
+
+        <div class="previous-guesses">
+            <h3>Previous Guesses (<span id="attemptCount">0</span>)</h3>
+            <div class="guesses-list" id="guessesList"></div>
+        </div>
+
+        <button id="resetBtn">Again!</button>
+        <script src="script.js"></script>
+</body>
+
+</html>
